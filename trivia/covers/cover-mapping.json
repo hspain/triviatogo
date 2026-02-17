@@ -1,0 +1,306 @@
+{
+  "2026-01-03": {
+    "image": "/trivia/covers/2026-01-03.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-01-04": {
+    "image": "/trivia/covers/2026-01-04.png",
+    "colors": {
+      "primary": "#F59E0B",
+      "secondary": "#06B6D4",
+      "text": "#FCD34D"
+    }
+  },
+  "2026-01-05": {
+    "image": "/trivia/covers/2026-01-05.png",
+    "colors": {
+      "primary": "#F59E0B",
+      "secondary": "#06B6D4",
+      "text": "#FCD34D"
+    }
+  },
+  "2026-01-06": {
+    "image": "/trivia/covers/2026-01-06.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-01-07": {
+    "image": "/trivia/covers/2026-01-07.png",
+    "colors": {
+      "primary": "#EC4899",
+      "secondary": "#F43F5E",
+      "text": "#F9A8D4"
+    }
+  },
+  "2026-01-08": {
+    "image": "/trivia/covers/2026-01-08.png",
+    "colors": {
+      "primary": "#F59E0B",
+      "secondary": "#06B6D4",
+      "text": "#FCD34D"
+    }
+  },
+  "2026-01-09": {
+    "image": "/trivia/covers/2026-01-09.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-01-10": {
+    "image": "/trivia/covers/2026-01-10.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-01-11": {
+    "image": "/trivia/covers/2026-01-11.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-01-12": {
+    "image": "/trivia/covers/2026-01-12.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-01-13": {
+    "image": "/trivia/covers/2026-01-13.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-01-14": {
+    "image": "/trivia/covers/2026-01-14.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-01-15": {
+    "image": "/trivia/covers/2026-01-15.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-01-16": {
+    "image": "/trivia/covers/2026-01-16.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-01-17": {
+    "image": "/trivia/covers/2026-01-17.png",
+    "colors": {
+      "primary": "#EC4899",
+      "secondary": "#F43F5E",
+      "text": "#F9A8D4"
+    }
+  },
+  "2026-01-18": {
+    "image": "/trivia/covers/2026-01-18.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-01-19": {
+    "image": "/trivia/covers/2026-01-19.png",
+    "colors": {
+      "primary": "#F59E0B",
+      "secondary": "#06B6D4",
+      "text": "#FCD34D"
+    }
+  },
+  "2026-01-20": {
+    "image": "/trivia/covers/2026-01-20.png",
+    "colors": {
+      "primary": "#F59E0B",
+      "secondary": "#06B6D4",
+      "text": "#FCD34D"
+    }
+  },
+  "2026-01-21": {
+    "image": "/trivia/covers/2026-01-21.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-01-22": {
+    "image": "/trivia/covers/2026-01-22.png",
+    "colors": {
+      "primary": "#EC4899",
+      "secondary": "#F43F5E",
+      "text": "#F9A8D4"
+    }
+  },
+  "2026-01-23": {
+    "image": "/trivia/covers/2026-01-23.png",
+    "colors": {
+      "primary": "#F59E0B",
+      "secondary": "#06B6D4",
+      "text": "#FCD34D"
+    }
+  },
+  "2026-01-24": {
+    "image": "/trivia/covers/2026-01-24.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-01-25": {
+    "image": "/trivia/covers/2026-01-25.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-01-26": {
+    "image": "/trivia/covers/2026-01-26.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-01-27": {
+    "image": "/trivia/covers/2026-01-27.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-01-28": {
+    "image": "/trivia/covers/2026-01-28.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-01-29": {
+    "image": "/trivia/covers/2026-01-29.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-01-30": {
+    "image": "/trivia/covers/2026-01-30.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-01-31": {
+    "image": "/trivia/covers/2026-01-31.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-02-01": {
+    "image": "/trivia/covers/2026-02-01.png",
+    "colors": {
+      "primary": "#EC4899",
+      "secondary": "#F43F5E",
+      "text": "#F9A8D4"
+    }
+  },
+  "2026-02-02": {
+    "image": "/trivia/covers/2026-02-02.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-02-03": {
+    "image": "/trivia/covers/2026-02-03.png",
+    "colors": {
+      "primary": "#F59E0B",
+      "secondary": "#06B6D4",
+      "text": "#FCD34D"
+    }
+  },
+  "2026-02-04": {
+    "image": "/trivia/covers/2026-02-04.png",
+    "colors": {
+      "primary": "#F59E0B",
+      "secondary": "#06B6D4",
+      "text": "#FCD34D"
+    }
+  },
+  "2026-02-05": {
+    "image": "/trivia/covers/2026-02-05.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-02-06": {
+    "image": "/trivia/covers/2026-02-06.png",
+    "colors": {
+      "primary": "#EC4899",
+      "secondary": "#F43F5E",
+      "text": "#F9A8D4"
+    }
+  },
+  "2026-02-07": {
+    "image": "/trivia/covers/2026-02-07.png",
+    "colors": {
+      "primary": "#F59E0B",
+      "secondary": "#06B6D4",
+      "text": "#FCD34D"
+    }
+  },
+  "2026-02-08": {
+    "image": "/trivia/covers/2026-02-08.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  },
+  "2026-02-09": {
+    "image": "/trivia/covers/2026-02-09.png",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "text": "#E879F9"
+    }
+  }
+}
